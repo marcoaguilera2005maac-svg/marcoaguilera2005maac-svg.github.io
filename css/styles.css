@@ -990,14 +990,14 @@ textarea { font-size: 1rem; }
 }
 .intro p { font-size: 1rem; margin-bottom: 2.25rem; }
 .duo { gap: 1.4rem; }
-.duo img { max-height: 280px; border-radius: 14px; }
+.duo img { aspect-ratio: 16 / 9; max-height: 280px; border-radius: 14px; }
 
 .band.location {
   padding: 3.5rem max(4%, calc((100% - 1120px) / 2));
   gap: 2.5rem;
 }
 .band-text p { font-size: 1rem; }
-.band.location > img { max-height: 340px; border-radius: 14px; }
+.band.location > img { aspect-ratio: 16 / 9; max-height: 340px; border-radius: 14px; }
 
 .props, .devs { width: min(1120px, 92%); padding-block: 3.5rem; }
 .lead { font-size: 0.98rem; margin-bottom: 2rem; }
@@ -1009,7 +1009,7 @@ textarea { font-size: 1rem; }
 
 /* Developers cards proportional to Featured Properties cards */
 .dev { display: flex; flex-direction: column; }
-.dev img { aspect-ratio: 4 / 3; object-fit: cover; object-position: center 18%; }
+.dev img { width: 100%; aspect-ratio: 3 / 4; max-height: 300px; object-fit: cover; object-position: center 15%; }
 .dev-info {
   margin: 0;
   padding: 1rem 1.15rem;
